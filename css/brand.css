@@ -1,0 +1,49 @@
+.brand {
+    width: calc(100% - 40px);
+    margin: 10px auto;
+    border-radius: 20px;
+    box-sizing: border-box;
+    height: 225px;
+    border: 1px solid lightgray;
+    .title {
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: start;
+        gap: 10px;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        span {
+            font-family: iranyekan;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        
+    }
+    .swiper {
+    width: inherit;
+    height: 60%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: white;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    img {
+        width: 70px;
+        height: 70px;
+    }
+    p {
+        font-family: iranyekan;
+        font-size: 12px;
+    }
+}
+
+
+}

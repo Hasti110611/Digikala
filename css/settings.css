@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+.wrapper {
+    width: 100%;
+}
+@font-face {
+    font-family: iranyekan;
+    src: url(../fonts/DigikalaNew-Regular.eot);
+    src: url(../fonts/DigikalaNew-Regular.ttf);
+    src: url(../fonts/DigikalaNew-Regular.woff);
+    src: url(../fonts/DigikalaNew-Regular.woff2);
+}
+::-webkit-scrollbar {
+    background-color: rgb(235, 235, 235);
+    width: 10px;
+}
+ul.subMenu-list::-webkit-scrollbar-thumb {
+    background-color: rgb(170, 170, 170);
+    border-radius: 20px;
+}

@@ -1,0 +1,297 @@
+footer {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    margin: 20px auto;
+    border-top: 1px solid lightgray;
+    padding: 20px 10px;
+
+    .iconAndbtn {
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: space-between;
+        .right {
+            width: 90%;
+            display: flex;
+            flex-flow: column nowrap;
+            gap: 20px;
+            .icon {
+                width: 20%;
+                svg {
+                    width: 80%;
+                }
+            }
+            .text {
+                font-family: iranyekan;
+                font-size: 12px;
+            }
+        }
+        .left {
+            display: flex;
+            align-items: center;
+                button {
+                    all: unset;
+                    box-sizing: border-box;
+                    padding: 10px 20px;
+                    border-radius: 5px;
+                    border: 1px solid lightgray;
+                    
+                    a {
+                        color: #a1a6b3;
+                        font-size: 14px;
+                        text-decoration: none;
+                        font-family: iranyekan;
+                        
+                    }
+
+            }
+        }
+    }
+    .icons {
+        width: 100%;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: space-evenly;
+        margin: 30px 0;
+        box-sizing: border-box;
+        .receive {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-flow: column nowrap;
+            gap: 10px;
+            p {
+                font-family: iranyekan;
+                font-size: 12px;
+                color: #58595c;
+            }
+        }
+    }
+    .describe {
+        width: 100%;
+        margin: 20px 0;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 15%;
+        flex-flow: row nowrap;
+        .text {
+            font-size: 15px;
+            font-family: iranyekan;
+            color: #58595c;
+            display: flex;
+            flex-flow: column nowrap;
+            gap: 10px;
+            .bold {
+                color: black;
+                font-weight: bold;
+            }
+        }
+        .order {
+            
+            display: flex;
+            flex-flow: column nowrap;
+            align-items: start;
+            justify-content: center;
+            gap: 20px;
+            .conection {
+                display: flex;
+                flex-flow: row nowrap;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+                .contact {
+                    svg {
+                        width: 40px;
+                        height: 40px;
+                    }
+                }
+            }
+            .text {
+                font-family: iranyekan;
+                font-size: 14px;
+                font-weight: bold;
+                color: #58595c;
+            }
+            .email {
+                display: flex;
+                flex-flow: row nowrap;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                input {
+                    width: 90%;
+                    height: 40px;
+                    border: unset;
+                    padding: 10px 30px;
+                    box-sizing: border-box;
+                    background-color: #ecedef;
+                    border-radius: 10px;
+                    &:focus {
+                        outline: unset;
+                    }
+                    &::placeholder {
+                        color: #a2a2a2;
+                        font-family: iranyekan;
+                        font-weight: bold;
+                    }
+                }
+                button {
+                    all: unset;
+                    width: 20%;
+                    padding: 10px 10px;
+                    box-sizing: border-box;
+                    border-radius: 10px;
+                    background-color: #cacaca;
+                    a {
+                        font-family: iranyekan;
+                        text-decoration: none;
+                        color: white;
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+    .panel {
+        width: calc(100% - 40px);
+        height: 75px;
+        box-sizing: border-box;
+        border-radius: 10px;
+        margin: 10px auto;
+        background-color: #3c4b6d;
+        padding: 10px 10px;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: space-between;
+        .right {
+            display: flex;
+            flex-flow: row nowrap;
+            align-items: center;
+            justify-content: start;
+            gap: 10px;
+            img {
+                width: 50px;
+                height: 50px;
+            }
+            .text {
+                font-family: iranyekan;
+                font-size: 18px;
+                color: white;
+                font-weight: bold;
+            }
+        }
+        .left {
+            display: flex;
+            flex-flow: row nowrap;
+            align-items: center;
+            justify-content: end;
+            gap: 10px;
+        }
+    }
+    .shop {
+        width: calc(100% - 40px);
+        margin: 0 auto;
+        height: 230px;
+        border-top: 1px solid lightgray;
+        box-sizing: border-box;
+        padding: 0 10px;
+        border-bottom: 1px solid lightgray;
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        .right {
+            display: flex;
+            flex-flow: column nowrap;
+            align-items: start;
+            justify-content: center;
+            gap: 10px;
+            .title {
+                font-family: iranyekan;
+                font-size: 18px;
+                font-weight: bold;
+                color: #707070;
+            }
+            p {
+                font-family: iranyekan;
+                font-size: 12px;
+                color: #707070;
+                
+            }
+        }
+        .left {
+            display: flex;
+            flex-flow: row nowrap;
+            align-items: center;
+            justify-content: end;
+            gap: 10px;
+            
+            .sapra {
+                width: 70px;
+                height: 70px;
+                border: 1px solid lightgray;
+                border-radius: 10px;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+            .rezi {
+                width: 70px;
+                height: 70px;
+                border: 1px solid lightgray;
+                border-radius: 10px;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+            .kasbokar {
+                width: 70px;
+                height: 70px;
+                border: 1px solid lightgray;
+                border-radius: 10px;
+                padding: 10px;
+                box-sizing: border-box;
+            }
+        }
+    }
+    .forUse {
+            font-family: iranyekan;
+            font-size: 12px;
+            color: #707070;
+            text-align: center;
+            box-sizing: border-box;
+            margin: 40px 0;
+    }
+    .icon-digi {
+        width: 100%;
+        height: 170px;
+        background-color: #f0f0f1;
+        box-sizing: border-box;
+        border-radius: 10px;
+        .brand {
+            width: 100%;
+            height: 100%;
+            display: grid;
+            grid-template-columns: repeat(9,1fr);
+            grid-template-rows: repeat(2,1fr);
+            
+            border-radius: 10px;
+            .svg {
+                display: flex;
+                border-left: 1px solid lightgray;
+                border-bottom: 1px solid lightgray;
+                align-items: center;
+                justify-content: center;
+                padding: 10px;
+                svg {
+                    width: 70%;
+                    height: 70%;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+}

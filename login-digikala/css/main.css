@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: iranyekan;
+    src: url(../fonts/DigikalaNew-Regular.eot);
+    src: url(../fonts/DigikalaNew-Regular.ttf);
+    src: url(../fonts/DigikalaNew-Regular.woff);
+    src: url(../fonts/DigikalaNew-Regular.woff2);
+}
+.login {
+    height: 400px;
+    width: 420px;
+    border: 2px solid #e0e0e2;
+    margin: 100px auto;
+    border-radius: 10px;
+    position: relative;
+    .digikala-right {
+        position: relative;
+    .icon{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 30px;
+    svg {
+        width: 40%;
+    }
+}
+    .right {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        position: absolute;
+        right: 50px;
+        top: 15px;
+        svg {
+            width: 5%;
+            top: 10px;
+            
+        
+        }
+    }
+    }
+    .text {
+        position: absolute;
+        right: 50px;
+        margin-top: 50px;
+        
+    }
+    .text-{
+        margin-top: 90px;
+        position: absolute;
+        right: 50px;
+        color: #81858b;
+    }
+    .input {
+        margin-top: 130px;
+        position: absolute;
+        right: 50px;
+        box-sizing: border-box;
+        width: 80%;
+        height: 50px;
+        border: 1px solid #e0e0e2;
+        border-radius: 6px;
+        padding: 0px 20px;
+        transition: 1000ms;
+        &:hover {
+            transition: 1000ms;
+
+        }
+    }
+    .input:focus {
+        outline: unset;
+        border: 2px solid black;
+        
+    }
+    .input:focus::placeholder {
+        color: black;
+        
+    }
+    
+    .bottom {
+        margin-top: 190px;
+        position: absolute;
+        right: 50px;
+        box-sizing: border-box;
+        width: 80%;
+        height: 50px;
+        background-color: #ef4056;
+        color: white;
+        border-radius: 6px;
+        border: unset;
+    }
+    
+    .end {
+        position: absolute;
+        right: 50px;
+        margin-top: 250px;
+        font-size: 12px;
+        color: #81858b;
+    }
+    .text,.text-,.input,.bottom,.end {
+        font-family: iranyekan;
+    }
+    .word {
+        color: #2bdaf5;
+    }
+
+}

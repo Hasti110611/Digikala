@@ -1,0 +1,486 @@
+header {
+    width: 100%;
+    height: 170px;
+    font-family: iranyekan;
+    box-shadow: 0px 1px 1px lightgray;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background-color: white;
+
+    .top {
+        background-color: #C2A27D;
+        text-align: center;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        p {
+
+            span {
+                color: rgba(0, 0, 0, 0.6);
+                font-size: 15px;
+                vertical-align: middle;
+            }
+        }
+
+    }
+
+    .middle {
+        width: 100%;
+        height: 59px;
+        display: flex;
+        padding: 0 20px;
+        box-sizing: border-box;
+
+        .right {
+            width: 70%;
+            height: 100%;
+            display: flex;
+            flex-flow: row nowrap;
+
+            .icon {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 20%;
+
+                svg {
+                    width: 90%;
+
+                }
+            }
+
+            .input {
+                display: flex;
+                justify-content: start;
+                align-items: center;
+                width: 50%;
+                height: 100%;
+
+                .container {
+                    width: 100%;
+                    display: flex;
+                    flex-flow: row nowrap;
+                    border-radius: 40px;
+                    background-color: #ecedef;
+                    align-items: center;
+                    padding: 0px 10px;
+
+                    svg {
+                        width: 20px;
+                        height: 20px;
+                        fill: #a1a3a8;
+                    }
+
+                    .search {
+                        width: 80%;
+                        height: 45px;
+                        box-sizing: border-box;
+                        padding: 0px 10px;
+                        border: unset;
+                        background-color: #ecedef;
+
+                        &:focus {
+                            outline: unset;
+                        }
+
+                        &::placeholder {
+                            color: #b4aaa8;
+                            font-weight: 600;
+                            font-family: iranyekan;
+                        }
+                    }
+                }
+            }
+        }
+
+        .left {
+            width: 30%;
+            height: 100%;
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: end;
+
+            .alert-login {
+                display: flex;
+                flex-flow: row nowrap;
+                align-items: center;
+                gap: 10px;
+
+                .bell {
+
+                    svg {
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+
+                .login {
+
+                    button {
+                        all: unset;
+                        box-sizing: border-box;
+                        padding: 5px 10px;
+                        border: 1px solid lightgray;
+                        border-radius: 10px;
+                        font-family: iranyekan;
+                        font-size: 12px;
+                        font-weight: bold;
+                        display: flex;
+                        flex-flow: row nowrap;
+                        gap: 5px;
+
+                        svg {
+                            width: 20px;
+                        }
+
+                        a {
+                            color: black;
+                            text-decoration: none;
+
+                        }
+
+                    }
+
+                }
+
+                .border-right {
+                    border-left: 1px solid lightgray;
+                    height: 24px;
+                }
+            }
+
+            .cart {
+                gap: 5px;
+                display: flex;
+                align-items: center;
+
+                svg {
+                    width: 30px;
+                    height: 30px;
+                    margin-right: 10px;
+                }
+            }
+        }
+    }
+
+    .bottom {
+        width: 100%;
+        height: 51px;
+        box-sizing: border-box;
+        padding: 0px 20px;
+
+        nav {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+
+            .menu {
+                height: 100%;
+
+                ul.menu-list {
+                    display: flex;
+                    flex-flow: row nowrap;
+                    width: 100%;
+                    height: 100%;
+                    gap: 20px;
+                    justify-content: start;
+                    align-items: center;
+                    list-style: none;
+
+                    li.menu-item {
+                        height: 100%;
+                        width: fit-content;
+                        display: flex;
+                        flex-flow: row nowrap;
+                        justify-content: start;
+                        align-items: center;
+                        gap: 10px;
+                        transition: 500ms;
+
+                        &:hover {
+                            .subMenu {
+                                display: block;
+                                transition: 1000ms;
+                            }
+                        }
+
+
+                        a {
+                            text-decoration: none;
+                            font-family: iranyekan;
+                            font-size: 14px;
+                            color: #66666D;
+
+
+
+                            &.textBold {
+                                font-weight: bold;
+                                color: black;
+
+                            }
+
+                            &.border-right {
+                                border-right: 1px solid lightgray;
+                                padding-right: 10px;
+                            }
+                        }
+
+                        svg {
+                            width: 15px;
+                            height: 15px;
+                            vertical-align: middle;
+
+                        }
+
+                        .subMenu {
+                            width: 75vw;
+                            height: 60vh;
+                            background-color: #ffffff;
+                            position: absolute;
+                            z-index: 2;
+                            top: 100%;
+                            right: 0;
+                            display: none;
+                            transition: 500ms;
+
+                            .subMenu-items {
+                                width: 20%;
+                                height: 100%;
+                                background-color: #f5f5f5;
+
+                                ul.subMenu-list {
+                                    width: 100%;
+                                    height: 100%;
+                                    display: flex;
+                                    flex-flow: column nowrap;
+                                    list-style: none;
+                                    overflow: auto;
+                                    direction: ltr;
+                                    scrollbar-width: thin;
+                                    &:not(:has(.subMenu-item:hover)) {
+                                        .subMenu-item:first-child {
+                                            .sub2Menu {
+                                                display: block;
+                                            }
+                                        }
+                                    }
+
+                                    li.subMenu-item {
+                                        list-style: none;
+                                        width: 100%;
+                                        padding: 20px 20px;
+                                        box-sizing: border-box;
+                                        transition: 500ms;
+                                        display: flex;
+                                        flex-flow: row nowrap;
+                                        justify-content: end;
+                                        &:hover {
+                                            .sub2Menu {
+                                                display: block;
+                                            }
+                                        }
+
+
+                                        a {
+                                            font-family: iranyekan;
+                                            font-size: 12px;
+                                            font-weight: bold;
+                                            color: black;
+                                            transition: 500ms;
+                                        }
+
+                                        &:hover {
+                                            background-color: white;
+
+                                            a {
+                                                color: crimson;
+                                            }
+
+
+                                        }
+
+                                        .sub2Menu {
+                                            width: 80%;
+                                            height: 100%;
+                                            background-color: #ffffff;
+                                            position: absolute;
+                                            left: 0;
+                                            top: 0;
+                                            overflow: auto;
+                                            scrollbar-width: thin;
+                                            display: flex;
+                                            justify-content: end;
+                                            flex-flow: column nowrap;
+                                            box-sizing: border-box;
+                                            padding: 20px 5px;
+                                            display: none;
+                                            
+
+                                            .subs {
+                                                width: 100%;
+                                                display: grid;
+                                                grid-template-columns: repeat(4, minmax(0, 1fr));
+                                                box-sizing: border-box;
+                                                padding: 20px 10px;
+                                                gap: 30px;
+
+
+                                            }
+
+                                            span {
+                                                font-size: 12px;
+                                                font-weight: bold;
+                                                color: #1f528e;
+                                                display: flex;
+                                                justify-content: end;
+                                                padding-right: 10px;
+                                            }
+
+                                            ul.texts {
+                                                li.text {
+                                                    .bold {
+                                                        color: black;
+                                                        border-right: 2px solid crimson;
+                                                        padding-right: 10px;
+                                                    }
+
+                                                    a {
+                                                        color: gray;
+                                                        transition: 500ms;
+                                                        white-space: nowrap;
+                                                    }
+
+                                                    &:hover {
+                                                        a {
+                                                            color: crimson;
+                                                        }
+
+                                                    }
+                                                }
+                                            }
+                                        }
+
+
+
+
+
+                                    }
+
+                                }
+                            }
+                        }
+
+
+                    }
+                }
+
+            }
+
+
+
+            .showBtn {
+                all: unset;
+                color: #f68725;
+                background-color: #FEF6EF;
+                padding: 8px 20px;
+                border-radius: 20px;
+                box-sizing: border-box;
+                font-family: iranyekan;
+                font-size: 12px;
+                cursor: pointer;
+                font-weight: bold;
+                display: flex;
+                flex-flow: row nowrap;
+                align-items: center;
+                justify-content: center;
+                gap: 5px;
+                display: block;
+                width: fit-content;
+                margin-bottom: 10px;
+
+                svg {
+                    width: 20px;
+                    height: 20px;
+                    vertical-align: middle;
+                }
+            }
+
+            .modal {
+                width: 50%;
+                height: 80vh;
+                background-color: whitesmoke;
+                position: absolute;
+                box-sizing: border-box;
+                border-radius: 20px;
+                top: -20px;
+                margin-right: 320px;
+                padding: 0 20px;
+                display: none;
+                transition: 500ms;
+
+                .parent {
+                    display: flex;
+                    flex-flow: row nowrap;
+                    align-items: center;
+                    justify-content: space-between;
+
+                    .right {
+                        font-family: iranyekan;
+
+                        p {
+                            color: #a1a3a8;
+                            font-size: 12px;
+                            margin-top: 5px;
+                        }
+
+                        .title {
+                            font-weight: bold;
+                            font-size: 16px;
+                            color: black;
+
+                        }
+                    }
+
+                    .left {
+                        font-size: 50px;
+                        color: #a1a3a8;
+
+                    }
+                }
+
+                .img {
+                    width: 100%;
+                    height: 100%;
+                    border-top: 1px solid lightgrey;
+                    padding: 10px;
+                    box-sizing: border-box;
+
+                    img {
+                        width: 100%;
+                        height: 400px;
+                    }
+                }
+            }
+
+            input#show:checked~.modal {
+                display: block;
+            }
+
+            input#show,
+            input#close {
+                display: none;
+            }
+
+        }
+    }
+
+
+}
